@@ -1,0 +1,97 @@
+{
+  "num_errors": 1341,
+  "top_confusions": [
+    {
+      "pair": "HerbaceousVegetation -> PermanentCrop",
+      "count": 73
+    },
+    {
+      "pair": "Highway -> River",
+      "count": 71
+    },
+    {
+      "pair": "AnnualCrop -> PermanentCrop",
+      "count": 55
+    },
+    {
+      "pair": "SeaLake -> Forest",
+      "count": 52
+    },
+    {
+      "pair": "Industrial -> Residential",
+      "count": 51
+    },
+    {
+      "pair": "PermanentCrop -> HerbaceousVegetation",
+      "count": 46
+    },
+    {
+      "pair": "PermanentCrop -> AnnualCrop",
+      "count": 44
+    },
+    {
+      "pair": "Residential -> Highway",
+      "count": 44
+    },
+    {
+      "pair": "River -> Highway",
+      "count": 37
+    },
+    {
+      "pair": "Residential -> HerbaceousVegetation",
+      "count": 36
+    }
+  ],
+  "example_errors": [
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2754.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "PermanentCrop"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1707.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "Industrial"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_817.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "Forest"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2000.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "PermanentCrop"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_505.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "HerbaceousVegetation"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2224.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "Highway"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1224.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "Highway"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_867.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "PermanentCrop"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2993.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "River"
+    },
+    {
+      "path": "EuroSAT_RGB/AnnualCrop/AnnualCrop_895.jpg",
+      "true_label": "AnnualCrop",
+      "predicted_label": "Pasture"
+    }
+  ]
+}
